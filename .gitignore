@@ -1,0 +1,12 @@
+runs/
+*.pt
+*.onnx
+*.engine
+dataset/train/images/
+dataset/valid/images/
+dataset/test/images/
+dataset/train/labels/
+dataset/valid/labels/
+dataset/test/labels/
+__pycache__/
+.env
