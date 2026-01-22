@@ -1,12 +1,30 @@
+# =========================
+# YOLO / ML Outputs
+# =========================
 runs/
 *.pt
 *.onnx
 *.engine
-dataset/train/images/
-dataset/valid/images/
-dataset/test/images/
-dataset/train/labels/
-dataset/valid/labels/
-dataset/test/labels/
+
+# =========================
+# Dataset (keep YAML only)
+# =========================
+dataset/
+
+# =========================
+# Python Junk
+# =========================
 __pycache__/
+*.pyc
+
+# =========================
+# Virtual Environment
+# =========================
+venv/
 .env
+
+# =========================
+# OS Junk
+# =========================
+.DS_Store
+Thumbs.db
